@@ -1,0 +1,1 @@
+Ler com atenção ok?
